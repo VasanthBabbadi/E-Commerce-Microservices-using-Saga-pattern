@@ -1,6 +1,5 @@
 E-Commerce Microservices with the Saga Pattern
 
-
 Problem Statement
 E-commerce transactions often involve multiple operations, including order creation, payment processing and inventory reservation. In a microservices architecture, these operations may execute in separate services with independent databases. A failure in one service can leave the overall transaction in an inconsistent state. For example, payment may succeed while inventory reservation fails.
 
